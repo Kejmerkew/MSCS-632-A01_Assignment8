@@ -1,0 +1,15 @@
+Sample Query => Expected Output
+
+children(john, L).              => L = [mary, mark].
+children(mary, L).              => L = [alice, bob].
+parent(john, mary).             => true
+siblings_list(mark, S).         => S = [mary].
+sibling(mary, mark).            => true
+grandparents_list(alice, G).    => G = [helen, john, paul, susan].
+grandparent(john, alice).       => true
+cousin(alice, chris).           => true
+cousins_list(alice, C).         => C = [carla, chris].
+descendants_list(john, D).      => D = [alice, bob, carla, chris, mark, mary].
+ancestor(john, carla).          => true
+siblings_list(alice, S).        => S = [bob].
+children(susan, L).             => L = [mary, mark].
